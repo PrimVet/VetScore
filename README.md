@@ -1,6 +1,6 @@
 # VetScore: Risk-Weighted Fact Verification for Veterinary Long-Form QA with Citations
 
-Code and data for the paper VetScore: Risk-Weighted Fact Verification for Veterinary Long-Form QA with Citations.
+Code and data for the paper [VetScore: Risk-Weighted Fact Verification for Veterinary Long-Form QA with Citations](https://arxiv.org/abs/2608.03675).
 
 ## Dataset
 
